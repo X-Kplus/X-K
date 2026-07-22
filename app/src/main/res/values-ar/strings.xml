@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">فاحص قوة كلمات المرور X-K</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">تحليل</string>
+    <string name="nav_generator">المولّد</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_about">حول</string>
+
+    <!-- Home / Live Analysis -->
+    <string name="home_title">تحليل كلمة المرور</string>
+    <string name="home_subtitle">محلل تشفيري فوري بزمن صفر</string>
+    <string name="home_password_placeholder">اكتب أو الصق كلمة المرور للتحليل</string>
+    <string name="home_show_password">إظهار كلمة المرور</string>
+    <string name="home_hide_password">إخفاء كلمة المرور</string>
+    <string name="home_copy">نسخ</string>
+    <string name="home_copied">تم النسخ — سيتم مسح الحافظة تلقائياً</string>
+    <string name="home_save_to_history">حفظ في السجل</string>
+    <string name="home_saved">تم الحفظ في السجل المشفّر</string>
+    <string name="home_clear">مسح</string>
+    <string name="home_strength_score">درجة القوة</string>
+    <string name="home_entropy">العشوائية</string>
+    <string name="home_bits_of_entropy">%1$.1f بت</string>
+
+    <!-- Security Tiers -->
+    <string name="tier_very_weak">ضعيفة جداً</string>
+    <string name="tier_weak">ضعيفة</string>
+    <string name="tier_medium">متوسطة</string>
+    <string name="tier_strong">قوية</string>
+    <string name="tier_very_strong">قوية جداً</string>
+
+    <!-- Analysis checklist -->
+    <string name="check_length">الطول (%1$d حرفاً)</string>
+    <string name="check_length_min">على الأقل 12 حرفاً</string>
+    <string name="check_uppercase">أحرف كبيرة</string>
+    <string name="check_lowercase">أحرف صغيرة</string>
+    <string name="check_numbers">أرقام</string>
+    <string name="check_symbols">رموز</string>
+    <string name="check_no_common_patterns">لا توجد أنماط شائعة</string>
+    <string name="check_no_dictionary">ليست كلمة قاموسية</string>
+    <string name="check_no_repeats">لا توجد أحرف مكررة</string>
+    <string name="check_no_sequences">لا توجد أحرف متسلسلة</string>
+    <string name="check_no_keyboard">لا توجد أنماط لوحة المفاتيح</string>
+
+    <!-- Pattern warnings -->
+    <string name="warn_repeated">تم اكتشاف أحرف مكررة</string>
+    <string name="warn_sequential">تم اكتشاف أحرف متسلسلة</string>
+    <string name="warn_keyboard">تم اكتشاف نمط لوحة المفاتيح</string>
+    <string name="warn_dictionary">تم اكتشاف كلمة قاموسية شائعة</string>
+    <string name="warn_short">كلمة المرور قصيرة جداً</string>
+
+    <!-- Recommendations -->
+    <string name="rec_add_length">زد الطول إلى 12 حرفاً على الأقل</string>
+    <string name="rec_add_uppercase">أضف أحرفاً كبيرة</string>
+    <string name="rec_add_lowercase">أضف أحرفاً صغيرة</string>
+    <string name="rec_add_numbers">أضف أرقاماً</string>
+    <string name="rec_add_symbols">أضف رموزاً</string>
+    <string name="rec_avoid_patterns">تجنّب الأحرف المكررة والمتسلسلة</string>
+    <string name="rec_avoid_dictionary">تجنّب كلمات القاموس الشائعة</string>
+    <string name="rec_avoid_keyboard">تجنّب أنماط لوحة المفاتيح</string>
+    <string name="rec_all_good">كلمة المرور لديك تلبي جميع الممارسات المثلى</string>
+    <string name="rec_empty">اكتب كلمة مرور لعرض التوصيات</string>
+    <string name="recommendations_title">التوصيات</string>
+
+    <!-- Crack time -->
+    <string name="crack_time_title">الوقت المقدّر للاختراق</string>
+    <string name="crack_time_online">هجوم متصل (ألف تخمين/ثانية)</string>
+    <string name="crack_time_offline">هجوم سريع غير متصل (10 مليار تخمين/ثانية)</string>
+    <string name="crack_time_gpu">عنقود GPU / ASIC (100 مليار+ تخمين/ثانية)</string>
+    <string name="crack_time_instant">فوراً</string>
+    <string name="crack_time_seconds">%1$s ثانية</string>
+    <string name="crack_time_minutes">%1$s دقيقة</string>
+    <string name="crack_time_hours">%1$s ساعة</string>
+    <string name="crack_time_days">%1$s يوماً</string>
+    <string name="crack_time_weeks">%1$s أسبوعاً</string>
+    <string name="crack_time_months">%1$s شهراً</string>
+    <string name="crack_time_years">%1$s سنة</string>
+    <string name="crack_time_centuries">%1$s قرناً</string>
+    <string name="crack_time_millennia">%1$s ألفية</string>
+    <string name="crack_time_eternity">حتى موت الكون</string>
+
+    <!-- Generator -->
+    <string name="generator_title">مولّد كلمات المرور</string>
+    <string name="generator_subtitle">توليد آمن تشفيرياً</string>
+    <string name="generator_length">الطول: %1$d</string>
+    <string name="generator_include_uppercase">أحرف كبيرة (A–Z)</string>
+    <string name="generator_include_lowercase">أحرف صغيرة (a–z)</string>
+    <string name="generator_include_numbers">أرقام (0–9)</string>
+    <string name="generator_include_symbols">رموز (!@#$…)</string>
+    <string name="generator_exclude_similar">استبعاد المتشابهة (l، 1، O، 0)</string>
+    <string name="generator_exclude_ambiguous">استبعاد الغامضة ({ } [ ] ( ) / \\ \')</string>
+    <string name="generator_generate">توليد</string>
+    <string name="generator_batch">دفعي</string>
+    <string name="generator_batch_count">عدد كلمات المرور: %1$d</string>
+    <string name="generator_empty_output">اضغط توليد لإنشاء كلمة مرور</string>
+    <string name="generator_no_charset">اختر مجموعة أحرف واحدة على الأقل</string>
+    <string name="generator_copy">نسخ</string>
+    <string name="generator_saved">تم الحفظ في السجل المشفّر</string>
+
+    <!-- History -->
+    <string name="history_title">سجل كلمات المرور</string>
+    <string name="history_subtitle">تخزين محلي مشفّر (SQLCipher)</string>
+    <string name="history_empty">لا توجد كلمات مرور محفوظة بعد</string>
+    <string name="history_search">بحث</string>
+    <string name="history_filter_all">الكل</string>
+    <string name="history_delete">حذف</string>
+    <string name="history_delete_all">مسح كل السجل</string>
+    <string name="history_confirm_delete_all">حذف جميع كلمات المرور المحفوظة؟ لا يمكن التراجع عن ذلك.</string>
+    <string name="history_confirm_delete_single">حذف إدخال كلمة المرور هذا؟</string>
+    <string name="dialog_confirm">تأكيد</string>
+    <string name="dialog_cancel">إلغاء</string>
+    <string name="history_category_label">الفئة</string>
+    <string name="history_category_label_default">غير مصنّف</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_subtitle">اضبط تفضيلات الأمان</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_arabic">العربية</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_animation_speed">سرعة الحركة</string>
+    <string name="settings_anim_0_5x">0.5×</string>
+    <string name="settings_anim_1x">1×</string>
+    <string name="settings_anim_2x">2×</string>
+    <string name="settings_anim_off">إيقاف</string>
+    <string name="settings_haptics">الاهتزاز</string>
+    <string name="settings_haptics_intensity">شدّة الاهتزاز</string>
+    <string name="settings_haptics_low">منخفضة</string>
+    <string name="settings_haptics_medium">متوسطة</string>
+    <string name="settings_haptics_high">عالية</string>
+    <string name="settings_clipboard">مسح الحافظة تلقائياً</string>
+    <string name="settings_clipboard_off">إيقاف</string>
+    <string name="settings_clipboard_30s">30 ثانية</string>
+    <string name="settings_clipboard_60s">60 ثانية</string>
+    <string name="settings_clipboard_2m">2 دقيقة</string>
+    <string name="settings_privacy_guard">حارس الخصوصية (FLAG_SECURE)</string>
+    <string name="settings_privacy_guard_desc">منع لقطات الشاشة ومعاينات التطبيقات الحديثة</string>
+
+    <!-- About -->
+    <string name="about_title">حول</string>
+    <string name="about_subtitle">فاحص قوة كلمات المرور X-K</string>
+    <string name="about_version">الإصدار %1$s (البناء %2$d)</string>
+    <string name="about_crypto_specs">المواصفات التشفيرية</string>
+    <string name="about_crypto_keystore">Android KeyStore (AES-256-GCM بدعم الأجهزة)</string>
+    <string name="about_crypto_sqlcipher">SQLCipher (تشفير كامل لقاعدة البيانات AES-256)</string>
+    <string name="about_crypto_secure_random">java.security.SecureRandom (CSPRNG)</string>
+    <string name="about_crypto_entropy">عشوائية شانون + NIST SP 800-63B</string>
+    <string name="about_developer">تطوير فريق X-K</string>
+    <string name="about_licenses">تراخيص المصدر المفتوح</string>
+    <string name="about_licenses_desc">مبني بـ AndroidX و Jetpack Compose و Hilt و Room و SQLCipher و Coroutines</string>
+    <string name="about_privacy">100٪ غير متصل · بدون إذن إنترنت · بدون تتبّع</string>
+    <string name="about_zero_trust">بنية الثقة الصفرية المعتمدة على المحلي</string>
+
+    <!-- Splash -->
+    <string name="splash_loading">تهيئة البيئة الآمنة…</string>
+
+    <!-- Misc -->
+    <string name="action_close">إغلاق</string>
+    <string name="action_dismiss">رفض</string>
+    <string name="action_ok">موافق</string>
+</resources>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">X-K Vérificateur de robustesse des mots de passe</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Analyser</string>
+    <string name="nav_generator">Générateur</string>
+    <string name="nav_history">Historique</string>
+    <string name="nav_settings">Réglages</string>
+    <string name="nav_about">À propos</string>
+
+    <!-- Home / Live Analysis -->
+    <string name="home_title">Analyse du mot de passe</string>
+    <string name="home_subtitle">Analyseur cryptographique en temps réel à latence zéro</string>
+    <string name="home_password_placeholder">Saisissez ou collez un mot de passe à analyser</string>
+    <string name="home_show_password">Afficher le mot de passe</string>
+    <string name="home_hide_password">Masquer le mot de passe</string>
+    <string name="home_copy">Copier</string>
+    <string name="home_copied">Copié — le presse-papiers sera effacé automatiquement</string>
+    <string name="home_save_to_history">Enregistrer dans l\'historique</string>
+    <string name="home_saved">Enregistré dans l\'historique chiffré</string>
+    <string name="home_clear">Effacer</string>
+    <string name="home_strength_score">Score de robustesse</string>
+    <string name="home_entropy">Entropie</string>
+    <string name="home_bits_of_entropy">%1$.1f bits</string>
+
+    <!-- Security Tiers -->
+    <string name="tier_very_weak">Très faible</string>
+    <string name="tier_weak">Faible</string>
+    <string name="tier_medium">Moyen</string>
+    <string name="tier_strong">Fort</string>
+    <string name="tier_very_strong">Très fort</string>
+
+    <!-- Analysis checklist -->
+    <string name="check_length">Longueur (%1$d caractères)</string>
+    <string name="check_length_min">Au moins 12 caractères</string>
+    <string name="check_uppercase">Lettres majuscules</string>
+    <string name="check_lowercase">Lettres minuscules</string>
+    <string name="check_numbers">Chiffres</string>
+    <string name="check_symbols">Symboles</string>
+    <string name="check_no_common_patterns">Aucun motif courant détecté</string>
+    <string name="check_no_dictionary">N\'est pas un mot du dictionnaire</string>
+    <string name="check_no_repeats">Aucun caractère répété</string>
+    <string name="check_no_sequences">Aucun caractère séquentiel</string>
+    <string name="check_no_keyboard">Aucun motif de clavier</string>
+
+    <!-- Pattern warnings -->
+    <string name="warn_repeated">Caractères répétés détectés</string>
+    <string name="warn_sequential">Caractères séquentiels détectés</string>
+    <string name="warn_keyboard">Motif de clavier détecté</string>
+    <string name="warn_dictionary">Mot du dictionnaire courant détecté</string>
+    <string name="warn_short">Le mot de passe est trop court</string>
+
+    <!-- Recommendations -->
+    <string name="rec_add_length">Augmentez la longueur à au moins 12 caractères</string>
+    <string name="rec_add_uppercase">Ajoutez des lettres majuscules</string>
+    <string name="rec_add_lowercase">Ajoutez des lettres minuscules</string>
+    <string name="rec_add_numbers">Ajoutez des chiffres</string>
+    <string name="rec_add_symbols">Ajoutez des symboles</string>
+    <string name="rec_avoid_patterns">Évitez les caractères répétés et séquentiels</string>
+    <string name="rec_avoid_dictionary">Évitez les mots du dictionnaire courants</string>
+    <string name="rec_avoid_keyboard">Évitez les motifs de clavier</string>
+    <string name="rec_all_good">Votre mot de passe respecte toutes les bonnes pratiques</string>
+    <string name="rec_empty">Saisissez un mot de passe pour voir les recommandations</string>
+    <string name="recommendations_title">Recommandations</string>
+
+    <!-- Crack time -->
+    <string name="crack_time_title">Temps de craquage estimé</string>
+    <string name="crack_time_online">Attaque en ligne (1 000 tentatives/sec)</string>
+    <string name="crack_time_offline">Attaque hors ligne rapide (10 milliards/sec)</string>
+    <string name="crack_time_gpu">Cluster GPU / ASIC (100 milliards+ tentatives/sec)</string>
+    <string name="crack_time_instant">Instantané</string>
+    <string name="crack_time_seconds">%1$s secondes</string>
+    <string name="crack_time_minutes">%1$s minutes</string>
+    <string name="crack_time_hours">%1$s heures</string>
+    <string name="crack_time_days">%1$s jours</string>
+    <string name="crack_time_weeks">%1$s semaines</string>
+    <string name="crack_time_months">%1$s mois</string>
+    <string name="crack_time_years">%1$s ans</string>
+    <string name="crack_time_centuries">%1$s siècles</string>
+    <string name="crack_time_millennia">%1$s millénaires</string>
+    <string name="crack_time_eternity">Mort thermique de l\'univers</string>
+
+    <!-- Generator -->
+    <string name="generator_title">Générateur de mots de passe</string>
+    <string name="generator_subtitle">Génération cryptographiquement sécurisée</string>
+    <string name="generator_length">Longueur : %1$d</string>
+    <string name="generator_include_uppercase">Majuscules (A–Z)</string>
+    <string name="generator_include_lowercase">Minuscules (a–z)</string>
+    <string name="generator_include_numbers">Chiffres (0–9)</string>
+    <string name="generator_include_symbols">Symboles (!@#$…)</string>
+    <string name="generator_exclude_similar">Exclure les similaires (l, 1, O, 0)</string>
+    <string name="generator_exclude_ambiguous">Exclure les ambigus ({ } [ ] ( ) / \\ \')</string>
+    <string name="generator_generate">Générer</string>
+    <string name="generator_batch">Lot</string>
+    <string name="generator_batch_count">Nombre de mots de passe : %1$d</string>
+    <string name="generator_empty_output">Appuyez sur générer pour créer un mot de passe</string>
+    <string name="generator_no_charset">Sélectionnez au moins un jeu de caractères</string>
+    <string name="generator_copy">Copier</string>
+    <string name="generator_saved">Enregistré dans l\'historique chiffré</string>
+
+    <!-- History -->
+    <string name="history_title">Historique des mots de passe</string>
+    <string name="history_subtitle">Stockage local chiffré (SQLCipher)</string>
+    <string name="history_empty">Aucun mot de passe enregistré pour l\'instant</string>
+    <string name="history_search">Rechercher</string>
+    <string name="history_filter_all">Tous</string>
+    <string name="history_delete">Supprimer</string>
+    <string name="history_delete_all">Effacer tout l\'historique</string>
+    <string name="history_confirm_delete_all">Supprimer tous les mots de passe enregistrés ? Cette action est irréversible.</string>
+    <string name="history_confirm_delete_single">Supprimer cette entrée de mot de passe ?</string>
+    <string name="dialog_confirm">Confirmer</string>
+    <string name="dialog_cancel">Annuler</string>
+    <string name="history_category_label">Catégorie</string>
+    <string name="history_category_label_default">Non catégorisé</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Réglages</string>
+    <string name="settings_subtitle">Configurez vos préférences de sécurité</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_arabic">العربية</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_animation_speed">Vitesse d\'animation</string>
+    <string name="settings_anim_0_5x">0.5×</string>
+    <string name="settings_anim_1x">1×</string>
+    <string name="settings_anim_2x">2×</string>
+    <string name="settings_anim_off">Désactivé</string>
+    <string name="settings_haptics">Retour haptique</string>
+    <string name="settings_haptics_intensity">Intensité haptique</string>
+    <string name="settings_haptics_low">Faible</string>
+    <string name="settings_haptics_medium">Moyenne</string>
+    <string name="settings_haptics_high">Élevée</string>
+    <string name="settings_clipboard">Effacement auto du presse-papiers</string>
+    <string name="settings_clipboard_off">Désactivé</string>
+    <string name="settings_clipboard_30s">30 secondes</string>
+    <string name="settings_clipboard_60s">60 secondes</string>
+    <string name="settings_clipboard_2m">2 minutes</string>
+    <string name="settings_privacy_guard">Garde de confidentialité (FLAG_SECURE)</string>
+    <string name="settings_privacy_guard_desc">Empêcher les captures d\'écran et les aperçus d\'applications récentes</string>
+
+    <!-- About -->
+    <string name="about_title">À propos</string>
+    <string name="about_subtitle">X-K Vérificateur de robustesse des mots de passe</string>
+    <string name="about_version">Version %1$s (Build %2$d)</string>
+    <string name="about_crypto_specs">Spécifications cryptographiques</string>
+    <string name="about_crypto_keystore">Android KeyStore (AES-256-GCM matériel)</string>
+    <string name="about_crypto_sqlcipher">SQLCipher (chiffrement complet de BDD AES-256)</string>
+    <string name="about_crypto_secure_random">java.security.SecureRandom (CSPRNG)</string>
+    <string name="about_crypto_entropy">Entropie de Shannon + NIST SP 800-63B</string>
+    <string name="about_developer">Développé par l\'équipe X-K</string>
+    <string name="about_licenses">Licences open source</string>
+    <string name="about_licenses_desc">Construit avec AndroidX, Jetpack Compose, Hilt, Room, SQLCipher, Coroutines</string>
+    <string name="about_privacy">100 % hors ligne · Aucune permission Internet · Aucune télémétrie</string>
+    <string name="about_zero_trust">Architecture Zero-Trust locale d\'abord</string>
+
+    <!-- Splash -->
+    <string name="splash_loading">Initialisation de l\'environnement sécurisé…</string>
+
+    <!-- Misc -->
+    <string name="action_close">Fermer</string>
+    <string name="action_dismiss">Ignorer</string>
+    <string name="action_ok">OK</string>
+</resources>

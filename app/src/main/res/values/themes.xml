@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme — strict dark mode -->
+    <style name="Theme.XK" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/xk_background</item>
+        <item name="android:navigationBarColor">@color/xk_background</item>
+        <item name="android:windowBackground">@color/xk_background</item>
+        <item name="android:colorBackground">@color/xk_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <!-- Splash screen theme -->
+    <style name="Theme.XK.Splash" parent="Theme.XK">
+        <item name="android:windowBackground">@color/xk_splash_bg</item>
+        <item name="android:windowSplashScreenBackground">@color/xk_splash_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_xk_logo</item>
+    </style>
+</resources>

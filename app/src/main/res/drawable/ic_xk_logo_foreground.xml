@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- X-K logo foreground for adaptive icon, centered within safe zone -->
+    <group
+        android:scaleX="0.62"
+        android:scaleY="0.62"
+        android:translateX="20.5"
+        android:translateY="20.5">
+        <path
+            android:fillColor="#4A352E"
+            android:strokeColor="#8A6855"
+            android:strokeWidth="2.5"
+            android:pathData="M60,8 L104,32 L104,88 L60,112 L16,88 L16,32 Z" />
+        <path
+            android:fillColor="#2D211D"
+            android:strokeColor="#C89A74"
+            android:strokeWidth="1.5"
+            android:pathData="M60,20 L92,38 L92,82 L60,100 L28,82 L28,38 Z" />
+        <path
+            android:strokeColor="#C89A74"
+            android:strokeWidth="6"
+            android:strokeLineCap="round"
+            android:pathData="M42,44 L78,76" />
+        <path
+            android:strokeColor="#8A6855"
+            android:strokeWidth="6"
+            android:strokeLineCap="round"
+            android:pathData="M78,44 L42,76" />
+        <path
+            android:fillColor="#C89A74"
+            android:pathData="M60,28 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+        <path
+            android:fillColor="#8BC34A"
+            android:pathData="M60,86 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    </group>
+</vector>

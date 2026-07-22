@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="xk_background">#2D211D</color>
+    <color name="xk_surface">#4A352E</color>
+    <color name="xk_primary">#8A6855</color>
+    <color name="xk_secondary">#C89A74</color>
+    <color name="xk_text_primary">#FFF6F0</color>
+    <color name="xk_text_secondary">#CBB5A6</color>
+    <color name="xk_border">#705247</color>
+    <color name="xk_danger">#F44336</color>
+    <color name="xk_warning_high">#FF5722</color>
+    <color name="xk_warning_low">#FFB300</color>
+    <color name="xk_success">#8BC34A</color>
+    <color name="xk_optimal">#4CAF50</color>
+
+    <!-- Splash screen background -->
+    <color name="xk_splash_bg">#2D211D</color>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer hexagon shield -->
+    <path
+        android:fillColor="#4A352E"
+        android:strokeColor="#8A6855"
+        android:strokeWidth="2.5"
+        android:pathData="M60,8 L104,32 L104,88 L60,112 L16,88 L16,32 Z" />
+
+    <!-- Inner accent hexagon -->
+    <path
+        android:fillColor="#2D211D"
+        android:strokeColor="#C89A74"
+        android:strokeWidth="1.5"
+        android:pathData="M60,20 L92,38 L92,82 L60,100 L28,82 L28,38 Z" />
+
+    <!-- X letter mark — left stroke -->
+    <path
+        android:strokeColor="#C89A74"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M42,44 L78,76" />
+
+    <!-- X letter mark — right stroke -->
+    <path
+        android:strokeColor="#8A6855"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M78,44 L42,76" />
+
+    <!-- K letter mark accent dot (top) -->
+    <path
+        android:fillColor="#C89A74"
+        android:pathData="M60,28 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+
+    <!-- Lock shackle accent (bottom) -->
+    <path
+        android:fillColor="#8BC34A"
+        android:pathData="M60,86 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>

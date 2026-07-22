@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">X-K Password Strength Checker</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Analyze</string>
+    <string name="nav_generator">Generator</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+
+    <!-- Home / Live Analysis -->
+    <string name="home_title">Password Analysis</string>
+    <string name="home_subtitle">Real-time zero-latency cryptographic analyzer</string>
+    <string name="home_password_placeholder">Type or paste a password to analyze</string>
+    <string name="home_show_password">Show password</string>
+    <string name="home_hide_password">Hide password</string>
+    <string name="home_copy">Copy</string>
+    <string name="home_copied">Copied — clipboard will auto-clear</string>
+    <string name="home_save_to_history">Save to history</string>
+    <string name="home_saved">Saved to encrypted history</string>
+    <string name="home_clear">Clear</string>
+    <string name="home_strength_score">Strength Score</string>
+    <string name="home_entropy">Entropy</string>
+    <string name="home_bits_of_entropy">%1$.1f bits</string>
+
+    <!-- Security Tiers -->
+    <string name="tier_very_weak">Very Weak</string>
+    <string name="tier_weak">Weak</string>
+    <string name="tier_medium">Medium</string>
+    <string name="tier_strong">Strong</string>
+    <string name="tier_very_strong">Very Strong</string>
+
+    <!-- Analysis checklist -->
+    <string name="check_length">Length (%1$d characters)</string>
+    <string name="check_length_min">At least 12 characters</string>
+    <string name="check_uppercase">Uppercase letters</string>
+    <string name="check_lowercase">Lowercase letters</string>
+    <string name="check_numbers">Numbers</string>
+    <string name="check_symbols">Symbols</string>
+    <string name="check_no_common_patterns">No common patterns detected</string>
+    <string name="check_no_dictionary">Not a dictionary word</string>
+    <string name="check_no_repeats">No repeated characters</string>
+    <string name="check_no_sequences">No sequential characters</string>
+    <string name="check_no_keyboard">No keyboard patterns</string>
+
+    <!-- Pattern warnings -->
+    <string name="warn_repeated">Repeated characters detected</string>
+    <string name="warn_sequential">Sequential characters detected</string>
+    <string name="warn_keyboard">Keyboard pattern detected</string>
+    <string name="warn_dictionary">Common dictionary word detected</string>
+    <string name="warn_short">Password is too short</string>
+
+    <!-- Recommendations -->
+    <string name="rec_add_length">Increase length to at least 12 characters</string>
+    <string name="rec_add_uppercase">Add uppercase letters</string>
+    <string name="rec_add_lowercase">Add lowercase letters</string>
+    <string name="rec_add_numbers">Add numbers</string>
+    <string name="rec_add_symbols">Add symbols</string>
+    <string name="rec_avoid_patterns">Avoid repeated characters and sequences</string>
+    <string name="rec_avoid_dictionary">Avoid common dictionary words</string>
+    <string name="rec_avoid_keyboard">Avoid keyboard patterns</string>
+    <string name="rec_all_good">Your password meets all best practices</string>
+    <string name="rec_empty">Type a password to see recommendations</string>
+    <string name="recommendations_title">Recommendations</string>
+
+    <!-- Crack time -->
+    <string name="crack_time_title">Estimated Crack Time</string>
+    <string name="crack_time_online">Online Attack (1K guesses/sec)</string>
+    <string name="crack_time_offline">Offline Fast Attack (10B guesses/sec)</string>
+    <string name="crack_time_gpu">GPU / ASIC Cluster (100B+ guesses/sec)</string>
+    <string name="crack_time_instant">Instant</string>
+    <string name="crack_time_seconds">%1$s seconds</string>
+    <string name="crack_time_minutes">%1$s minutes</string>
+    <string name="crack_time_hours">%1$s hours</string>
+    <string name="crack_time_days">%1$s days</string>
+    <string name="crack_time_weeks">%1$s weeks</string>
+    <string name="crack_time_months">%1$s months</string>
+    <string name="crack_time_years">%1$s years</string>
+    <string name="crack_time_centuries">%1$s centuries</string>
+    <string name="crack_time_millennia">%1$s millennia</string>
+    <string name="crack_time_eternity">Heat death of the universe</string>
+
+    <!-- Generator -->
+    <string name="generator_title">Password Generator</string>
+    <string name="generator_subtitle">Cryptographically secure generation</string>
+    <string name="generator_length">Length: %1$d</string>
+    <string name="generator_include_uppercase">Uppercase (A–Z)</string>
+    <string name="generator_include_lowercase">Lowercase (a–z)</string>
+    <string name="generator_include_numbers">Numbers (0–9)</string>
+    <string name="generator_include_symbols">Symbols (!@#$…)</string>
+    <string name="generator_exclude_similar">Exclude similar (l, 1, O, 0)</string>
+    <string name="generator_exclude_ambiguous">Exclude ambiguous ({ } [ ] ( ) / \\ \')</string>
+    <string name="generator_generate">Generate</string>
+    <string name="generator_batch">Batch</string>
+    <string name="generator_batch_count">Number of passwords: %1$d</string>
+    <string name="generator_empty_output">Tap generate to create a password</string>
+    <string name="generator_no_charset">Select at least one character set</string>
+    <string name="generator_copy">Copy</string>
+    <string name="generator_saved">Saved to encrypted history</string>
+
+    <!-- History -->
+    <string name="history_title">Password History</string>
+    <string name="history_subtitle">Encrypted local storage (SQLCipher)</string>
+    <string name="history_empty">No saved passwords yet</string>
+    <string name="history_search">Search</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_delete">Delete</string>
+    <string name="history_delete_all">Clear All History</string>
+    <string name="history_confirm_delete_all">Delete all saved passwords? This cannot be undone.</string>
+    <string name="history_confirm_delete_single">Delete this password entry?</string>
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="history_category_label">Category</string>
+    <string name="history_category_label_default">Uncategorized</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Configure your security preferences</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_arabic">العربية</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_animation_speed">Animation Speed</string>
+    <string name="settings_anim_0_5x">0.5×</string>
+    <string name="settings_anim_1x">1×</string>
+    <string name="settings_anim_2x">2×</string>
+    <string name="settings_anim_off">Off</string>
+    <string name="settings_haptics">Haptic Feedback</string>
+    <string name="settings_haptics_intensity">Haptic Intensity</string>
+    <string name="settings_haptics_low">Low</string>
+    <string name="settings_haptics_medium">Medium</string>
+    <string name="settings_haptics_high">High</string>
+    <string name="settings_clipboard">Clipboard Auto-Clear</string>
+    <string name="settings_clipboard_off">Off</string>
+    <string name="settings_clipboard_30s">30 seconds</string>
+    <string name="settings_clipboard_60s">60 seconds</string>
+    <string name="settings_clipboard_2m">2 minutes</string>
+    <string name="settings_privacy_guard">Privacy Guard (FLAG_SECURE)</string>
+    <string name="settings_privacy_guard_desc">Prevent screenshots and recent-apps previews</string>
+
+    <!-- About -->
+    <string name="about_title">About</string>
+    <string name="about_subtitle">X-K Password Strength Checker</string>
+    <string name="about_version">Version %1$s (Build %2$d)</string>
+    <string name="about_crypto_specs">Cryptographic Specifications</string>
+    <string name="about_crypto_keystore">Android KeyStore (Hardware-backed AES-256-GCM)</string>
+    <string name="about_crypto_sqlcipher">SQLCipher (AES-256 Full-DB Encryption)</string>
+    <string name="about_crypto_secure_random">java.security.SecureRandom (CSPRNG)</string>
+    <string name="about_crypto_entropy">Shannon Entropy + NIST SP 800-63B</string>
+    <string name="about_developer">Developed by the X-K Team</string>
+    <string name="about_licenses">Open Source Licenses</string>
+    <string name="about_licenses_desc">Built with AndroidX, Jetpack Compose, Hilt, Room, SQLCipher, Coroutines</string>
+    <string name="about_privacy">100% Offline · Zero Internet Permission · No Telemetry</string>
+    <string name="about_zero_trust">Zero-Trust Local-First Architecture</string>
+
+    <!-- Splash -->
+    <string name="splash_loading">Initializing secure environment…</string>
+
+    <!-- Misc -->
+    <string name="action_close">Close</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_ok">OK</string>
+</resources>
